@@ -1,6 +1,5 @@
 public class Sign {
 
-
     public String message;
     public int width;
 
@@ -9,7 +8,6 @@ public class Sign {
         message = m;
         width = w;
     }
-
 
     public int numberOfLines(){
         if (message.length()%width == 0)
